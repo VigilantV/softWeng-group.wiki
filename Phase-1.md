@@ -1,6 +1,6 @@
 # Sprint 1
 ## Issue #1
-ورود / ثبت نام] - علیرضا امیری نژاد]
+[ورود / ثبت نام](https://github.com/VigilantV/softWeng-group/tree/main/Phase%201/Sprint%201/Issue%2001)
 ## Issue #2
 فراموشی گذرواژه - علیرضا امیری نژاد
 ## Issue #6
@@ -13,7 +13,6 @@
 نمایه - مبین مهرپور
 ## Issue #17
 قالب اصلی - مبین مهرپور
-[I'm an inline-style link](https://www.google.com)
 # Sprint 2
 ## Issue #8
 دیوار - علیرضا امیری نژاد
