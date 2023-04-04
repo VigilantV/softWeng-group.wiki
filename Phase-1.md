@@ -1,6 +1,6 @@
 # Sprint 1
 ## Issue #1
-ورود / ثبت نام - علیرضا امیری نژاد
+ورود / ثبت نام] - علیرضا امیری نژاد])(https://github.com/VigilantV/softWeng-group/tree/main/Phase%201/Sprint%201/Issue%2001)
 ## Issue #2
 فراموشی گذرواژه - علیرضا امیری نژاد
 ## Issue #6
