@@ -1,5 +1,6 @@
 # Sprint 1
 
+
 ## Issue #01
 [ورود / ثبت نام](https://github.com/VigilantV/softWeng-group/tree/main/Phase%201/Sprint%201/Issue%2001)
 
@@ -13,82 +14,153 @@
 
 علیرضا امیری نژاد
 
+
+
 ## Issue #06
 [تعویض گذرواژه](https://github.com/VigilantV/softWeng-group/tree/main/Phase%201/Sprint%201/Issue%2006)
+
+
 علیرضا امیری نژاد
+
+
 
 ## Issue #16
 [لیست دوستان](https://github.com/VigilantV/softWeng-group/tree/main/Phase%201/Sprint%201/Issue%2016)
+
+
 مهراب غیبی
+
+
 
 ## Issue #05
 [به روزرسانی نمایه](https://github.com/VigilantV/softWeng-group/tree/main/Phase%201/Sprint%201/Issue%2005)
+
+
 مهراب غیبی
+
+
 
 ## Issue #3
 [نمایه](https://github.com/VigilantV/softWeng-group/tree/main/Phase%201/Sprint%201/Issue%2003)
+
+
 مبین مهرپور
+
+
 
 ## Issue #17
 [قالب اصلی](https://github.com/VigilantV/softWeng-group/tree/main/Phase%201/Sprint%201/Issue%2017)
+
+
 مبین مهرپور
+
+
 
 # Sprint 2
 
+
 ## Issue #08
 [دیوار](https://github.com/VigilantV/softWeng-group/tree/main/Phase%201/Sprint%202/Issue%2008)
+
+
 علیرضا امیری نژاد
+
+
 
 ## Issue #04
 [اعلان ها](https://github.com/VigilantV/softWeng-group/tree/main/Phase%201/Sprint%202/Issue%2004)
+
+
 علیرضا امیری نژاد
+
+
 
 ## Issue #11
 [ایجاد رویداد](https://github.com/VigilantV/softWeng-group/tree/main/Phase%201/Sprint%202/Issue%2011)
+
+
 علی قربانی
+
+
 
 ## Issue #12
 [ایجاد خبر](https://github.com/VigilantV/softWeng-group/tree/main/Phase%201/Sprint%202/Issue%2011)
+
+
 علی قربانی
+
+
 
 ## Issue #13
 [ایجاد نظرسنجی](https://github.com/VigilantV/softWeng-group/tree/main/Phase%201/Sprint%202/Issue%2013)
+
+
 علی قربانی
+
 
 ## Issue #09
 [گروه ها (قسمت اول)](https://github.com/VigilantV/softWeng-group/tree/main/Phase%201/Sprint%202/Issue%2009)
+
+
 مهراب غیبی
+
+
 
 ## Issue #10
 [انجمن ها (قسمت اول)](https://github.com/VigilantV/softWeng-group/tree/main/Phase%201/Sprint%202/Issue%2010)
+
+
 مبین مهرپور
+
 
 # Sprint 3
 
+
 ## Issue #07
 [داشبورد](https://github.com/VigilantV/softWeng-group/tree/main/Phase%201/Sprint%203/Issue%2007)
+
+
 علیرضا امیری نژاد
+
 
 ## Issue #14
 [افزودن ویدیو](https://github.com/VigilantV/softWeng-group/tree/main/Phase%201/Sprint%203/Issue%2014)
+
+
 علی قربانی
+
 
 ## Issue #15
 [افزودن تصویر](https://github.com/VigilantV/softWeng-group/tree/main/Phase%201/Sprint%203/Issue%2015)
+
+
 علی قربانی
+
 
 ## Issue #18
 [اضافه کردن پست جدید](https://github.com/VigilantV/softWeng-group/tree/main/Phase%201/Sprint%203/Issue%2018)
+
+
 علی قربانی
+
 
 ## Issue #20
 [گروه ها (قسمت دوم)](https://github.com/VigilantV/softWeng-group/tree/main/Phase%201/Sprint%203/Issue%2020)
+
+
 مهراب غیبی
+
+
 
 ## Issue #19
 [انجمن ها (قسمت دوم)](https://github.com/VigilantV/softWeng-group/tree/main/Phase%201/Sprint%203/Issue%2019)
+
+
 مبین مهرپور
+
 
 ## Issue #22
 [مرور و بهبود](https://github.com/VigilantV/softWeng-group/issues/22)
+
+
 تمام اعضا
